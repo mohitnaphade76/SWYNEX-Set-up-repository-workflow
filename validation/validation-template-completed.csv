@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accepted,Accepted - All validation checks passed,PASS,"Rows checked: 24; File: output/practice-data-working.csv"
+T02,Missing or empty input,Rejected,Rejected - Input file is empty or missing,PASS,"Rows checked: 0; File: validation/test-inputs/empty-input.csv"
+T03,Constraint violation,Rejected,Rejected - duration_seconds must be a non-negative whole number,PASS,"Rows checked: 24; File: validation/test-inputs/constraint-violation.csv"
