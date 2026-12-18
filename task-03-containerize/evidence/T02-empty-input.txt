@@ -1,0 +1,9 @@
+docker : ERROR: Input CSV contains no data records.
+At line:2 char:5
++     docker run --rm `
++     ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: Input CS...o data records.:String 
+   ) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Exit code: 1

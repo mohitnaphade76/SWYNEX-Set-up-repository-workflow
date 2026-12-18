@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Process 24 records successfully","Processed 24 records; exit code 0",PASS,evidence/T01-normal-input.txt
+T02,Empty input,"Reject input with no data records","Rejected with 'Input CSV contains no data records'; exit code 1",PASS,evidence/T02-empty-input.txt
+T03,Constraint violation,"Reject negative duration","Rejected with 'Row 2: duration_seconds cannot be negative'; exit code 1",PASS,evidence/T03-constraint-violation.txt

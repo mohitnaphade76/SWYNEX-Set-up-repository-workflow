@@ -1,0 +1,3 @@
+SUCCESS: Validated and processed 24 records.
+Output written to: /app/output/practice-data-working.csv
+Exit code: 0

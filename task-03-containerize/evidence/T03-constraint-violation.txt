@@ -1,0 +1,9 @@
+docker : ERROR: Row 2: duration_seconds cannot be negative.
+At line:2 char:5
++     docker run --rm `
++     ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: Row 2: d...ot be negative.:String 
+   ) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Exit code: 1
