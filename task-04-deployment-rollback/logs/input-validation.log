@@ -1,0 +1,17 @@
+TASK 04 - VALIDATION EVIDENCE
+Date: 2026-12-19
+
+T01 - Normal Input
+Expected: Process 24 records successfully.
+Observed: SUCCESS: Validated and processed 24 records.
+Result: PASS
+
+T02 - Empty Input
+Expected: Reject CSV with no data records.
+Observed: ERROR: Input CSV contains no data records.
+Result: PASS
+
+T03 - Constraint Violation
+Expected: Reject negative duration_seconds.
+Observed: ERROR: Row 2: duration_seconds cannot be negative.
+Result: PASS

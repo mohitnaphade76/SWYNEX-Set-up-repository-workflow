@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Process 24 records,24 records processed successfully,PASS,logs/input-validation.log
+T02,Empty input,Reject empty CSV,No data records error,PASS,logs/input-validation.log
+T03,Constraint violation,Reject negative duration,Negative duration error on row 2,PASS,logs/input-validation.log
+T04,Rollback verification,Restore Version 1.0,Version 1.0 active and healthy after rollback,PASS,logs/rollback.log
